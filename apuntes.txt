@@ -1,0 +1,143 @@
+clase 1
+"dislay block, cupa todo el blocque, nada puede ir ahi"
+png fondo tranparente, jpg no
+atributos html adentro de la etiqueta de apertura
+atributo = "valor"
+<etiqueta atributo = "valor">
+display inline, se pone al lado
+web 1,2,3,4
+1 web de lectura
+2 web de lectura y escritura
+3 web semantica
+4 web movil
+podes coppiar la dir de la imagen y pegarla en src= en imagen
+rojo = caducado
+
+clase 2
+color: modos/ propiedades/ circulo cromatico/ armonias
+modos
+RGB luz (usamos este) es mas saturado
+CMYK color pigmaneto
+propiedades
+matiz(hue), Valor(escala de grises), saturacion(grado de fuerza)
+armonias
+colores complementarios (colores opuestos en el circulo cromatico)
+triadas(triangulo de color)
+tetradas(cuatro colores en cuadrado)
+monocromaticos(un color y lo desaturas)
+analogos(partis de un color y giras a la izquierda o a la derecha en circulo cromatico)
+ascento de color(un color llama la atencion)
+colores frios y calidos
+<i> <u> <v> tipos de texto </n>
+<br> tira abajo el texto
+<section>
+
+CSS
+<style>
+        body{
+            background-color:#EAE2B0
+        }
+</style>
+Selector de tipo
+
+*{ este es el universal
+
+}
+
+comentario ctrl k y despues ctrl c
+o /* */
+clase o id para agrupar
+<p class"x"> en el body
+.x{
+
+} en el header
+class para muchos que comparten
+<p id="y"> en body y solo cuando es uno solo
+#y{
+
+}en el head
+
+jerarquia tipo < class < id < style en linea (parcial)
+
+todo lo del head lo pasas a un css, que lo linkeas con link
+
+a las imagenes les podes poner id
+div = section
+
+podes poner width o height = 50% pero tiene que estar contenido
+
+textalign-center en styles/ css
+float right en el estilo de la imagen
+float width
+float ctrl spacio
+
+clase 3 tablas
+table compuesta de celdas(col)
+no uses grid
+<tr> filas (table row)
+toma el tamanio del mas grande por default
+semanario
+object fit, para que encaje en el empaquetado
+podes dar proporciones segun el padre
+object contain lo contiene segun que tiene mas, alto o ancho, se ve completa
+cover, te lo recorta
+fill lo rellena, como el default
+scaledown, rebaja para que entre
+te paso un docs*
+opacity para la transparencia de 1(se ve) a 0(no se ve)
+background(overlay)
+mix blend mode, efectos a imagenes
+clip path, para que tenga forma de circulo
+filtrer , grayscale, etc 
+borderradius para redondear
+
+claese 4 tipografias y tp nuevo
+modelo de cajas
+desde arriba a la izquierda hasta terminar abajo a la derecha(bordes)
+inline (links e imagenes)
+pading adentro
+margin afuera
+div es un elemento en boloque al igual que el section, div es mejor
+textalign-left/right/center
+margin (arriba, abajo, iz, derecha) auto reparte
+tipografias
+fuentes para llamar la atencion
+serif linea virtual tipografia diario
+tamanio, tipografia y color para resaltar
+pesos weight bold, fina y gruesa
+la letra x te dice que altura tiene la tipografia
+combinar 2 fuentes, tene en cuenta cual tiene mas relevancia
+que se diferencie, 1 que llame la atencion y la otra que no
+si el texto es chico pone una fuente mas light, si es mas grande podes usar bold
+Serias, informales, alegres, elegantes, el tipo de fuente que uses va a marcar la pagina
+serif tiene rayita
+https://fontjoy.com/ para ver fuentes
+google fonts para instalarla
+style="font-family"
+en css, en @import copia el codigo sin el style, y lo pegas en un @import url
+display:block para links <a>
+
+<a href="", style="background-color: aqua; display:inline-block; width:30px">
+tambien podes usar padding
+div para superponer imagenes
+
+clase 5 listas
+box-sizesing content-box; se le suman los bordes
+ctrl+k ctrl+c
+100vw el ancho de la ventana(este es mejor que el %)
+box_sizesing border-box; no se le suman los bordes, este es el que va
+pagina de listas, tipo wikipedia
+listas sin ordenar y ordenadas
+control space para ver las opciones
+list-style-type none para que no tenga vinietas
+border bottom dashed (y otras opciones para darle estilo al borde)
+nav bar siempre tiene que quedar igual
+
+botones de navegacion interna
+a href"#h2" podes meter cualquier cosa
+# solo te lleva al tope de la pagina
+/inline block e inline
+
+clase 6 playlist
+archivo clase 4 para tener un icono
+contenido multimedia

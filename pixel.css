@@ -1,0 +1,33 @@
+.bg{
+    background-color: green;
+    width: 20px;
+    height: 20px;
+}
+.line{
+    background-color: black;
+    width: 20px;
+    height: 20px;
+}
+.base{
+    background-color: orangered;
+    width: 20px;
+    height: 20px;
+}
+.flame{
+    background-color: red;
+    width: 20px;
+    height: 20px;
+}
+.pt{
+    background-color: yellow;
+    width: 20px;
+    height: 20px;
+}
+.tum{
+    background-color: yellow;
+    width: 20px;
+    height: 20px;
+}
+.void{
+    background-color: white;
+}
